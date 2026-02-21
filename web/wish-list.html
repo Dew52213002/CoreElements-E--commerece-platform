@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="Cache-Control" content="no-store"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <meta http-equiv="Expires" content="0"/>
+        <title>Core Elements | Wishlist</title>
+
+        <link rel="icon" type="image/x-icon" href="assets/images/Core Element11.png" />
+
+        <!-- ========================= CSS here ========================= -->
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="stylesheet" href="assets/css/style.css" />
+        <link rel="stylesheet" href="assets/css/LineIcons.3.0.css" />
+        <link rel="stylesheet" href="assets/css/tiny-slider.css" />
+        <link rel="stylesheet" href="assets/css/glightbox.min.css" />
+        <link rel="stylesheet" href="assets/css/notification.css" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+
+    </head>
+
+    <body>
+        <!--[if lte IE 9]>
+          <p class="browserupgrade">
+            You are using an <strong>outdated</strong> browser. Please
+            <a href="https://browsehappy.com/">upgrade your browser</a> to improve
+            your experience and security.
+          </p>
+        <![endif]-->
+
+        <!-- Preloader -->
+        <div class="preloader">
+            <div class="preloader-inner">
+                <div class="preloader-icon">
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+        <!-- /End Preloader -->
+
+
+        <section class="section py-3 py-md-5 py-xl-8">
+            <div class="container">
+                <h3 class="mb-3">My Wishlist</h3>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <!-- Cart Items -->
+                        <div class="card mb-2 rounded-0" id="wishlist-item-container">
+                            <div class="card-body mt-5 mb-5">
+                                <h3 class="text-center" style="font-weight: bold;">Your Wishlist is empty</h3>
+                            </div>
+
+                        </div>
+
+
+                        <!-- Continue Shopping Button -->
+                        <div class="text-start mb-4">
+                            <div class="button">
+                                <a class="btn col-12" href="index.html#trending-product">Continue Shopping</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ========================= scroll-top ========================= -->
+        <a href="#" class="scroll-top">
+            <i class="lni lni-chevron-up"></i>
+        </a>
+
+        <!-- ========================= JS here ========================= -->
+        <script src="assets/js/bootstrap.min.js"></script>
+        <script src="assets/js/tiny-slider.js"></script>
+        <script src="assets/js/glightbox.min.js"></script>
+        <script src="assets/js/notification.js"></script>
+        <script src="assets/js/main.js"></script>
+        <script src="assets/js/my-account.js"></script>
+        
+        <script src="assets/js/wishlist.js"></script>
+        <!-- Header/Footer Include Script -->
+        <script>
+            // Load header and footer
+            document.addEventListener('DOMContentLoaded', function () {
+                fetch('header.html')
+                        .then(response => response.text())
+                        .then(data => {
+                            document.body.insertAdjacentHTML('afterbegin', data);
+                    loadDataHome();
+                    loadWishlistItems();
+                        });
+
+                fetch('footer.html')
+                        .then(response => response.text())
+                        .then(data => {
+                            document.body.insertAdjacentHTML('beforeend', data);
+                        });
+            });
+        </script>
+        <script type="text/javascript">
+            //========= Hero Slider 
+            tns({
+                container: '.hero-slider',
+                slideBy: 'page',
+                autoplay: true,
+                autoplayButtonOutput: false,
+                mouseDrag: true,
+                gutter: 0,
+                items: 1,
+                nav: false,
+                controls: true,
+                controlsText: ['<i class="lni lni-chevron-left"></i>', '<i class="lni lni-chevron-right"></i>'],
+            });
+
+            //======== Brand Slider
+            tns({
+                container: '.brands-logo-carousel',
+                autoplay: true,
+                autoplayButtonOutput: false,
+                mouseDrag: true,
+                gutter: 15,
+                nav: false,
+                controls: false,
+                responsive: {
+                    0: {
+                        items: 1,
+                    },
+                    540: {
+                        items: 3,
+                    },
+                    768: {
+                        items: 5,
+                    },
+                    992: {
+                        items: 6,
+                    }
+                }
+            });
+        </script>
+    </body>
+
+</html>

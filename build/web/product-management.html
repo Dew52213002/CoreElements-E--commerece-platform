@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="description" content="Responsive Admin &amp; Dashboard Template based on Bootstrap 5">
+        <meta name="author" content="AdminKit">
+        <meta name="keywords"
+              content="adminkit, bootstrap, bootstrap 5, admin, dashboard, template, responsive, css, sass, html, theme, front-end, ui kit, web">
+
+        <title>Core Elements | Admin Panel</title>
+
+        <link rel="icon" type="image/x-icon" href="assets/images/Core Element11.png" />
+
+        <!-- ========================= CSS here ========================= -->
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+        <link rel="stylesheet" href="assets/css/LineIcons.3.0.css" />
+        <link rel="stylesheet" href="assets/css/tiny-slider.css" />
+        <link rel="stylesheet" href="assets/css/glightbox.min.css" />
+        <link rel="stylesheet" href="assets/css/notification.css" />
+        <link rel="stylesheet" href="assets/css/style.css" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+
+        <link href="css/app.css" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    </head>
+
+    <body onload="loadTableProductData();">
+        <div class="wrapper">
+            <nav id="sidebar" class="sidebar js-sidebar">
+                <div class="sidebar-content js-simplebar">
+                    <a class="sidebar-brand" >
+                        <span class="align-middle "><img src="assets/images/Core Element13.png" alt="Logo" style="height: 50px; justify-content: center; align-items: center;"></span>
+                    </a>
+
+                    <ul class="sidebar-nav">
+                        <li id="username2" class="username text-white h-5">
+                            <a  id="user-name-link">User Name</a>
+                        </li>
+                        <li class="sidebar-header">
+                            Pages
+                        </li>
+
+                        <li class="sidebar-item">
+                            <a class="sidebar-link" href="add-product.html">
+                                <span class="align-middle">Add Product</span>
+                            </a>
+                        </li>
+
+                        <li class="sidebar-item">
+                            <a class="sidebar-link" href="product-management.html">
+                                <span class="align-middle">Product Management</span>
+                            </a>
+                        </li>
+
+                        <li class="sidebar-item">
+                            <a class="sidebar-link" href="product-reports.html">
+                                <span class="align-middle">Product Reports</span>
+                            </a>
+                        </li>
+
+                        <li class="sidebar-item">
+                            <a class="sidebar-link" href="user-reports.html">
+                                <span class="align-middle">User Reports</span>
+                            </a>
+                        </li>
+
+                        <li class="sidebar-item">
+                            <a class="sidebar-link" href="index.html">
+                                <span class="align-middle">GO TO HOME</span>
+                            </a>
+                        </li>
+
+
+                    </ul>
+
+
+                </div>
+            </nav>
+
+            <div class="main">
+                <nav class="navbar navbar-expand navbar-light navbar-bg">
+                    <a class="sidebar-toggle js-sidebar-toggle">
+                        <i class="hamburger align-self-center"></i>
+                    </a>
+
+                            
+                </nav>
+
+                <main class="content">
+                    <div class="container-fluid ">
+                        <div class="row">
+                            <!--add product type-->
+                            <div class="col-lg-6">
+                                <div class="card border-0 rounded-1">
+                                    <div class="card-body p-3 p-md-4 p-xl-5">
+                                        <h2 class="mb-5 col-12" style="font-weight: bold;">Add Product Type</h2>
+                                        <form class=" col-12">
+                                            <div class="row">
+                                                <div class="row col-12">
+                                                    <div class="alert alert-danger d-none text-center mb-3 " role="alert"  id="message">
+                                                        <!-- Alert message will be inserted here -->
+                                                    </div>
+                                                    <div class="col-12 mb-2">
+                                                        <div class="form-floating mb-1">
+                                                            <input type="productType" class="form-control rounded-1 border-secondary "
+                                                                   name="productType" id="productType" placeholder="Product Type" required />
+                                                            <label for="productType" class="form-label">ProductType</label>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-6">
+                                                        <div class="d-grid">
+                                                            <div class="button">
+                                                                <a class="btn col-12" type="submit" onclick="addProductType();">Add</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-6">
+                                                        <div class="d-grid">
+                                                            <div class="button">
+                                                                <a class="btn col-12" type="submit" onclick="updateProductType();" disabled>Update</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="card-header">
+
+                                                        <h5 class="card-title mb-0">Product Types</h5>
+                                                    </div>
+                                                    <div class="d-flex col-12 mb-3">
+                                                        <input class="form-control border-secondary rounded-1" type="search"
+                                                               placeholder="Search Product types" aria-label="Search" id="searchProductType">
+
+                                                    </div>
+                                                    <div style="max-height: 200px; overflow-y: auto;">
+                                                        <table class="table table-hover my-0">
+                                                            <thead>
+                                                                <tr>
+                                                                    <th>Id</th>
+                                                                    <th class="d-none d-xl-table-cell">Product Type</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody id="product-type-table">
+
+                                                            </tbody>
+                                                        </table>
+                                                    </div>        
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--add product type-->
+                            <!--add product Brand-->
+                            <div class="col-lg-6">
+                                <div class="card border-0 rounded-1">
+                                    <div class="card-body p-3 p-md-4 p-xl-5">
+                                        <h2 class="mb-5 col-12" style="font-weight: bold;">Add Brands</h2>
+
+                                        <form class="col-12">
+                                            <div class="row">
+                                                <div class="row col-12">
+                                                    <div class="alert alert-danger d-none text-center mb-3" role="alert" id="messageBrand">
+                                                        <!-- Alert message will be inserted here -->
+                                                    </div>
+                                                    <div class="col-12 mb-2">
+                                                        <div class="form-floating mb-1">
+                                                            <input type="productBrand" class="form-control rounded-1 border-secondary"
+                                                                   name="productBrand" id="productBrand" placeholder="Brand" required />
+                                                            <label for="productBrand" class="form-label">Brand</label>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-6">
+                                                        <div class="d-grid">
+                                                            <div class="button">
+                                                                <a class="btn col-12" type="submit" onclick="addProductBrand();">Add</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-6">
+                                                        <div class="d-grid">
+                                                            <div class="button">
+                                                                <a class="btn col-12" type="submit" onclick="updateProductBrand();">Update</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="card-header">
+                                                        <h5 class="card-title mb-0">Brands</h5>
+                                                    </div>
+                                                    <div class="d-flex col-12 mb-3">
+                                                        <input class="form-control me-2 border-secondary rounded-1" type="search"
+                                                               placeholder="Search Brands" aria-label="Search" id="searchProductBrand">
+
+                                                    </div>
+                                                    <div style="max-height: 200px; overflow-y: auto;">
+                                                        <table class="table table-hover my-0">
+                                                            <thead>
+                                                                <tr>
+                                                                    <th>Id</th>
+                                                                    <th class="d-none d-xl-table-cell">Brand</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody id="product-brand-table">
+
+                                                            </tbody>
+                                                        </table>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!--add product Brand-->
+                            <!--add product Color-->
+                            <div class="col-lg-6">
+                                <div class="card border-0 rounded-1">
+                                    <div class="card-body p-3 p-md-4 p-xl-5">
+                                        <h2 class="mb-5 col-12" style="font-weight: bold;">Add Colors</h2>
+
+                                        <form  class=" col-12">
+                                            <div class="row">
+                                                <div class="row col-12">
+                                                    <div class="alert alert-danger d-none text-center mb-3" role="alert" id="messageColor">
+                                                        <!-- Alert message will be inserted here -->
+                                                    </div>
+                                                    <div class="col-12 mb-2">
+                                                        <div class="form-floating mb-1">
+                                                            <input type="productColor" class="form-control rounded-1 border-secondary "
+                                                                   name="productColor" id="productColor" placeholder="ProductColor" required />
+                                                            <label for="productColor" class="form-label">Product Color</label>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-6">
+                                                        <div class="d-grid">
+                                                            <div class="button">
+                                                                <a class="btn col-12" type="submit" onclick="addProductColor();">Add</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-6">
+                                                        <div class="d-grid">
+                                                            <div class="button">
+                                                                <a class="btn col-12" type="submit" onclick="updateProductColor();">Update</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="card-header">
+
+                                                        <h5 class="card-title mb-0">Colors</h5>
+                                                    </div>
+                                                    <div class="d-flex col-12 mb-3">
+                                                        <input class="form-control me-2 border-secondary rounded-1" type="search"
+                                                               placeholder="Search Colors" aria-label="Search" id="searchProductColor">
+
+                                                    </div>
+                                                    <div style="max-height: 200px; overflow-y: auto;">
+                                                        <table class="table table-hover my-0">
+                                                            <thead>
+                                                                <tr>
+                                                                    <th>Id</th>
+                                                                    <th class="d-none d-xl-table-cell">Color</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody id="product-color-table">
+
+                                                            </tbody>
+                                                        </table>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--add product color-->
+                            <!--add product size-->
+                            <div class="col-lg-6">
+                                <div class="card border-0 rounded-1">
+                                    <div class="card-body p-3 p-md-4 p-xl-5">
+                                        <h2 class="mb-5 col-12" style="font-weight: bold;">Add Sizes</h2>
+
+                                        <form  class=" col-12">
+                                            <div class="row">
+                                                <div class="row col-12">
+                                                    <div class="alert alert-danger d-none text-center mb-3" role="alert"  id="messageSize">
+                                                        <!-- Alert message will be inserted here -->
+                                                    </div>
+                                                    <div class="col-12 mb-2">
+                                                        <div class="form-floating mb-1">
+                                                            <input type="productSize" class="form-control rounded-1 border-secondary "
+                                                                   name="productSize" id="productSize" placeholder="ProductSize" required />
+                                                            <label for="productSize" class="form-label">Size</label>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-6">
+                                                        <div class="d-grid">
+                                                            <div class="button">
+                                                                <a class="btn col-12" type="submit" onclick="addProductSize();">Add</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-6">
+                                                        <div class="d-grid">
+                                                            <div class="button">
+                                                                <a class="btn col-12" type="submit" onclick="updateProductSize();">Update</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="card-header">
+
+                                                        <h5 class="card-title mb-0">Sizes</h5>
+                                                    </div>
+                                                    <div class="d-flex col-12 mb-3">
+                                                        <input class="form-control me-2 border-secondary rounded-1" type="search"
+                                                               placeholder="Search Sizes" aria-label="Search" id="searchProductSize">
+                                                    </div>
+                                                    <div style="max-height: 200px; overflow-y: auto;">
+                                                        <table class="table table-hover my-0">
+                                                            <thead>
+                                                                <tr>
+                                                                    <th>Id</th>
+                                                                    <th class="d-none d-xl-table-cell">Size</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody id="product-size-table">
+
+                                                            </tbody>
+                                                        </table>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--add product size-->
+
+
+                        </div>
+
+                    </div>
+                </main>
+
+            </div>
+        </div>
+
+        <script src="js/app.js"></script>
+        <script src="assets/js/product-listing.js"></script>
+
+        <!-- ========================= JS here ========================= -->
+
+
+
+        <script src="assets/js/bootstrap.min.js"></script>
+        <script src="assets/js/tiny-slider.js"></script>
+        <script src="assets/js/glightbox.min.js"></script>
+        <script src="assets/js/notification.js"></script>
+        <script src="assets/js/main.js"></script>
+        <script src="assets/js/sign-in.js"></script>
+        <script src="assets/js/my-account.js"></script>
+        <script src="assets/js/product-management.js"></script>
+        <script>getUserData2();
+                                                                    loadTableProductData();</script>
+
+
+
+    </body>
+
+</html>

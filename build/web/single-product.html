@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <meta http-equiv="Cache-Control" content="no-store" />
+        <meta http-equiv="Pragma" content="no-cache" />
+        <meta http-equiv="Expires" content="0" />
+        <title id="title-header"></title>
+
+        <link rel="icon" type="image/x-icon" href="assets/images/Core Element11.png" />
+
+
+        <!-- ========================= CSS here ========================= -->
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+        <link rel="stylesheet" href="assets/css/LineIcons.3.0.css" />
+        <link rel="stylesheet" href="assets/css/tiny-slider.css" />
+        <link rel="stylesheet" href="assets/css/glightbox.min.css" />
+        <link rel="stylesheet" href="assets/css/notification.css" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+
+    </head>
+
+    <body >
+        <!--[if lte IE 9]>
+              <p class="browserupgrade">
+                You are using an <strong>outdated</strong> browser. Please
+                <a href="https://browsehappy.com/">upgrade your browser</a> to improve
+                your experience and security.
+              </p>
+            <![endif]-->
+
+        <!-- Preloader -->
+        <div class="preloader">
+            <div class="preloader-inner">
+                <div class="preloader-icon">
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+        <!-- /End Preloader -->
+
+        <!-- Start Item Details -->
+        <section class="item-details section">
+            <div class="container">
+                <div class="top-area">
+                    <div class="row">
+
+                        <div class="col-lg-6 col-md-12 col-12">
+                            <div class="product-images">
+                                <main id="gallery">
+                                    <div class="main-img">
+                                        <img src="" id="current" alt="#">
+                                    </div>
+                                    <div class="images">
+                                        <img src="assets/images/product-details/01.jpg" class="img" alt="#" id="image1">
+                                        <img src="assets/images/product-details/02.jpg" class="img" alt="#" id="image2">
+                                        <img src="" class="img" alt="#" id="image3">
+                                        <img src="" class="img" alt="#" id="image4">
+
+                                    </div>
+                                </main>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-md-12 col-12 mt-3">
+                            <div class="product-info">
+                                <h2 class="title" id="product-title">GoPro Karma Camera Drone</h2>
+                                <p class="product-brand mb-3" style="font-weight: bold;" >Brand :<a id="product-brand"></a></p>
+                                <h5 class="product-price" style="font-weight: bold;" >Rs.<a id="product-price"></a></h5>
+                                <p class="info-text" id="product-description">Elevate your casual wear with the HADA Ladies Casual Pants—crafted with a soft cotton blend for breathable comfort all day long. 
+                                    The minimalist design and flattering straight fit make them an easy go-to for versatile styling. Whether you're heading out or 
+                                    staying in, they’re made to keep you comfortable without compromising on look.</p>
+                                <p class="product-color mb-2" style="font-weight: bold;" >Color : <a id="product-color"></a></p>
+                                <p class="product-size mb-2" style="font-weight: bold;" >Size : <a id="product-size"></a></p>
+                                <p class="product-qty mb-2" style="font-weight: bold;" >Store : <a id="product-qty"></a></p>
+                                <div class="row">
+
+                                    <div class="input-group rounded-0 mb-2">
+                                        <button class="btn btn-outline-secondary btn-sm rounded-0 decrement"
+                                                type="button">-</button>
+                                        <input style="max-width:100px" type="text"
+                                               class="form-control  form-control-sm text-center quantity-input" value="1" id="add-to-cart-qty">
+                                        <button class="btn btn-outline-secondary btn-sm rounded-0 increment"
+                                                type="button">+</button>
+                                    </div>
+                                </div>
+                                <div class="bottom-content">
+                                    <div class="row align-items-end">
+                                        <div class="col-lg-6 col-md-4 col-12">
+                                            <div class="button cart-button">
+                                                <button class="btn" style="width: 100%;" id="add-to-cart-main" onclick="addToCart();">Add to Cart</button>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-6 col-md-4 col-12">
+                                            <div class="wish-button">
+                                                <button class="btn" id="add-to-wishlist-main" onclick="addToWishlist();"><i class="lni lni-heart"></i> To Wishlist</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Start Trending Product Area -->
+        <section class="trending-product section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+
+                        <h4>You may also like</h4>
+                    </div>
+                </div>
+                <div class="row" id="smiler-product-main">
+                    <div class="col-lg-3 col-md-6 col-12" id="similer-product">
+                        <!-- Start Single Product -->
+                        <div class="single-product">
+                            <div class="product-image" id="similer-product-div1">
+                                <a id="similer-product-image-click"><img id="similer-product-image" src=""></a>
+                                <div class="button" id="similer-product-add-wishlist">
+                                    <a class="btn"><i class="lni lni-heart"></i></a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="similer-product-brand" id="similer-product-brand">brand</span>
+                                <h4 class="title">
+                                    <a href="single-product.html" id="similer-product-title">Xiaomi Mi Band 5</a>
+                                </h4>
+                                <span class="category" id="similer-product-color"></span>
+                                <span class="category" id="similer-product-size"></span>
+                                <div class="price">
+                                    <span id="similer-product-price"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- End Single Product -->
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- End Trending Product Area -->
+        <!-- End Item Details -->
+
+        <!-- ========================= scroll-top ========================= -->
+        <a href="#" class="scroll-top">
+            <i class="lni lni-chevron-up"></i>
+        </a>
+
+        <!-- ========================= JS here ========================= -->
+       <script src="assets/js/bootstrap.min.js"></script>
+        <script src="assets/js/tiny-slider.js"></script>
+        <script src="assets/js/glightbox.min.js"></script>
+        <script src="assets/js/notification.js"></script>
+        <script src="assets/js/main.js"></script>
+        <script src="assets/js/verify-account.js"></script>
+        <script src="assets/js/wishlist.js"></script>
+        <script src="assets/js/single-product.js"></script>
+
+        <script src="assets/js/my-account.js"></script>
+        <script src="assets/js/index.js"></script>
+        <script src="assets/js/single-product.js">loadData();</script>
+        <script >
+            loadData();
+        </script>
+
+        <!-- Header/Footer Include Script -->
+        <script>
+            // Load header and footer
+            document.addEventListener('DOMContentLoaded', function () {
+                fetch('header.html')
+                        .then(response => response.text())
+                        .then(data => {
+                            document.body.insertAdjacentHTML('afterbegin', data);
+                            loadDataHome();
+                            indexOnloadFunctions();
+                        });
+
+
+                fetch('footer.html')
+                        .then(response => response.text())
+                        .then(data => {
+                            document.body.insertAdjacentHTML('beforeend', data);
+                        });
+            });
+
+            document.addEventListener('DOMContentLoaded', function () {
+                // Get all increment and decrement buttons
+                const incrementButtons = document.querySelectorAll('.increment');
+                const decrementButtons = document.querySelectorAll('.decrement');
+                // Add event listeners for increment buttons
+                incrementButtons.forEach(button => {
+                    button.addEventListener('click', function () {
+                        const input = this.previousElementSibling; // Get the input element
+                        let value = parseInt(input.value); // Parse the current value
+                        input.value = value + 1; // Increment the value
+                    });
+                });
+                // Add event listeners for decrement buttons
+                decrementButtons.forEach(button => {
+                    button.addEventListener('click', function () {
+                        const input = this.nextElementSibling; // Get the input element
+                        let value = parseInt(input.value); // Parse the current value
+                        if (value > 1) { // Prevent decrementing below 1
+                            input.value = value - 1; // Decrement the value
+                        }
+                    });
+                });
+            });
+
+            // Remove this timeout if you want manual control of alerts
+        </script>
+        <script type="text/javascript">
+            //========= Hero Slider 
+            tns({
+                container: '.hero-slider',
+                slideBy: 'page',
+                autoplay: true,
+                autoplayButtonOutput: false,
+                mouseDrag: true,
+                gutter: 0,
+                items: 1,
+                nav: false,
+                controls: true,
+                controlsText: ['<i class="lni lni-chevron-left"></i>', '<i class="lni lni-chevron-right"></i>'],
+            });
+
+            //======== Brand Slider
+            tns({
+                container: '.brands-logo-carousel',
+                autoplay: true,
+                autoplayButtonOutput: false,
+                mouseDrag: true,
+                gutter: 15,
+                nav: false,
+                controls: false,
+                responsive: {
+                    0: {
+                        items: 1,
+                    },
+                    540: {
+                        items: 3,
+                    },
+                    768: {
+                        items: 5,
+                    },
+                    992: {
+                        items: 6,
+                    }
+                }
+            });
+        </script>
+        <script type="text/javascript">
+            const current = document.getElementById("current");
+            const opacity = 0.6;
+            const imgs = document.querySelectorAll(".img");
+            imgs.forEach(img => {
+                img.addEventListener("click", (e) => {
+                    //reset opacity
+                    imgs.forEach(img => {
+                        img.style.opacity = 1;
+                    });
+                    current.src = e.target.src;
+                    //adding class 
+                    //current.classList.add("fade-in");
+                    //opacity
+                    e.target.style.opacity = opacity;
+                });
+            });
+        </script>
+    </body>
+
+</html>
+

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Core Elements | Search Products</title>
+
+        <link rel="icon" type="image/x-icon" href="assets/images/Core Element11.png" />
+
+        <!-- ========================= CSS here ========================= -->
+        <link rel="stylesheet" type="text/css" href="styles/bootstrap4/bootstrap.min.css">
+        <link href="plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+        <link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.2.1/owl.carousel.css">
+        <link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.2.1/owl.theme.default.css">
+        <link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.2.1/animate.css">
+        <link rel="stylesheet" type="text/css" href="plugins/jquery-ui-1.12.1.custom/jquery-ui.css">
+        <link rel="stylesheet" type="text/css" href="styles/categories_styles.css">
+        <link rel="stylesheet" type="text/css" href="styles/categories_responsive.css">
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+        <link rel="stylesheet" href="assets/css/LineIcons.3.0.css" />
+        <link rel="stylesheet" href="assets/css/tiny-slider.css" />
+        <link rel="stylesheet" href="assets/css/notification.css" />
+        <link rel="stylesheet" href="assets/css/style.css" />
+        <link rel="stylesheet" href="assets/css/glightbox.min.css" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+
+    </head>
+
+    <body>
+        <!--[if lte IE 9]>
+          <p class="browserupgrade">
+            You are using an <strong>outdated</strong> browser. Please
+            <a href="https://browsehappy.com/">upgrade your browser</a> to improve
+            your experience and security.
+          </p>
+        <![endif]-->
+
+        <!-- Preloader -->
+        <div class="preloader">
+            <div class="preloader-inner">
+                <div class="preloader-icon">
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+        <!-- /End Preloader -->
+
+        <section class="section py-3 py-md-5 py-xl-8">
+            <div class="container">
+                <div class="row gy-4">
+
+
+
+                    <!--filter-->
+                    <div class="col-lg-3 align-items-center">
+                        <!-- Sidebar -->
+
+                        <div class="sidebar">
+                            <div class="alert alert-danger d-none fade text-center" role="alert"  id="message">
+                                <!-- Alert message will be inserted here -->
+                            </div>
+                            <!-- navbar search start -->
+
+                            <div class="mb-4" >
+                                <input  class="form-control rounded-0" type="text" placeholder="Search"  onkeyup="searchByName();" id="searchProductName"> 
+                            </div>
+
+
+                            <!-- navbar search Ends -->
+
+                            <div class="sidebar_section">
+                                <div class="sidebar_title">
+                                    <h5>Product Category</h5>
+                                </div>
+                                <ul class="sidebar_categories" id="category-options">
+                                    <li id="category-li"><a href="#" id="category-a">Men</a></li>
+                                    <!--<li class="active"><a href="#"><span><i class="fa fa-angle-double-right" aria-hidden="true"></i></span>Women</a></li>-->
+
+                                </ul>
+                            </div>
+
+                            <div class="sidebar_section">
+                                <div class="sidebar_title">
+                                    <h5>Product Type</h5>
+                                </div>
+                                <ul class="checkboxes1" id="productType-options">
+                                    <li id="productType-li"><i class="fa fa-square-o" aria-hidden="
+                                                               " id="productType-i"></i><span id="productType-a">Pant</span></li>
+                                    <!--<li class="active"><i class="fa fa-square" aria-hidden="true"></i><span>M</span></li>-->
+
+                                </ul>
+                                <div class="show_more1">
+                                    <span><span>+</span>Show More</span>
+                                </div>
+                            </div>
+
+                            <!-- Price Range Filtering -->
+                            <div class="sidebar_section">
+                                <div class="sidebar_title">
+                                    <h5>Filter by Price</h5>
+                                </div>
+                                <p>
+                                    <input type="text" id="amount" readonly style="border:0; color: #0d00c7; font-weight:bold;">
+                                </p>
+                                <div id="slider-range"></div>
+                            </div>
+
+                            <!-- Sizes -->
+                            <div class="sidebar_section">
+                                <div class="sidebar_title">
+                                    <h5>Sizes</h5>
+                                </div>
+                                <ul class="checkboxes2" id="size-options">
+                                    <li id="size-li"><i class="fa fa-square-o" aria-hidden="true" id="size-i"></i><span id="size-a">S</span></li>
+                                </ul>
+                                <div class="show_more2">
+                                    <span><span>+</span>Show More</span>
+                                </div>
+                            </div>
+
+                            <!-- Color -->
+                            <div class="sidebar_section">
+                                <div class="sidebar_title">
+                                    <h5>Color</h5>
+                                </div>
+                                <ul class="checkboxes3" id="color-options">
+                                    <li id="color-li"><i class="fa fa-square-o" aria-hidden="true" id="color-i"></i><span id="color-a">Black</span></li>
+                                </ul>
+                                <div class="show_more3">
+                                    <span><span>+</span>Show More</span>
+                                </div>
+                            </div>
+
+                            <!--Brand-->
+                            <div class="sidebar_section">
+                                <div class="sidebar_title">
+                                    <h5>Brand</h5>
+                                </div>
+                                <ul class="checkboxes4" id="brand-options">
+                                    <li id="brand-li"><i class="fa fa-square-o" aria-hidden="true" id="brand-i"></i><span id="brand-a">Black</span></li>
+                                </ul>
+                                <div class="show_more4">
+                                    <span><span>+</span>Show More</span>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                    </div>
+                    <!--filter-->
+
+                    <!-- form1  -->
+                    <div class=" col-lg-9" >
+                        <div class="row" id="search-page-product-container">
+
+
+                            <div class="col-lg-4 col-md-6 col-12"  >
+                                <!-- Start Single Product -->
+                                <div class="single-product">
+                                    <div class="product-image">
+                                        <img src="assets/images/products/product-8.jpg" alt="#">
+                                        <div class="button">
+                                            <a href="product-details.html" class="btn"><i class="lni lni-cart"></i> Add to Cart</a>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <span class="category">Laptop</span>
+                                        <h4 class="title">
+                                            <a href="product-grids.html">Apple MacBook Air</a>
+                                        </h4>
+                                        <ul class="review">
+                                            <li><i class="lni lni-star-filled"></i></li>
+                                            <li><i class="lni lni-star-filled"></i></li>
+                                            <li><i class="lni lni-star-filled"></i></li>
+                                            <li><i class="lni lni-star-filled"></i></li>
+                                            <li><i class="lni lni-star-filled"></i></li>
+                                            <li><span>5.0 Review(s)</span></li>
+                                        </ul>
+                                        <div class="price">
+                                            <span>$899.00</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- End Single Product -->
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+                    <div class="row">
+                        <div class="col-12 d-flex justify-content-center mt-4">
+                            <nav id="pagination-container">
+                                <ul class="pagination">
+                                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+
+
+                    <!-- form1 -->
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ========================= scroll-top ========================= -->
+        <a href="#" class="scroll-top">
+            <i class="lni lni-chevron-up"></i>
+        </a>
+
+        <!-- ========================= JS here ========================= -->
+        <script src="assets/js/bootstrap.min.js"></script>
+        <script src="assets/js/tiny-slider.js"></script>
+        <script src="assets/js/glightbox.min.js"></script>
+        <script src="js/jquery-3.2.1.min.js"></script>
+        <script src="styles/bootstrap4/popper.js"></script>
+        <script src="styles/bootstrap4/bootstrap.min.js"></script>
+        <script src="plugins/Isotope/isotope.pkgd.min.js"></script>
+        <script src="plugins/OwlCarousel2-2.2.1/owl.carousel.js"></script>
+        <script src="plugins/easing/easing.js"></script>
+        <script src="plugins/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+        <script src="js/categories_custom.js"></script>
+        <script src="assets/js/main.js"></script>
+        <script src="assets/js/wishlist.js"></script>
+        <script src="assets/js/cart.js"></script>
+        <script src="assets/js/index.js"></script>
+        <script src="assets/js/search.js"></script>
+        <script src="assets/js/notification.js"></script>
+        <script src="assets/js/verify-account.js"></script>
+        <script src="assets/js/my-account.js"></script>
+        <script >loadSearchProductData();</script>
+        <!-- Header/Footer Include Script -->
+        <script>
+
+            // Load header and footer
+            document.addEventListener('DOMContentLoaded', function () {
+                fetch('header.html')
+                        .then(response => response.text())
+                        .then(data => {
+                            document.body.insertAdjacentHTML('afterbegin', data);
+                            loadDataHome();
+                            indexOnloadFunctions();
+                            loadProductDataHome();
+                            updateProductView();
+                        });
+
+                fetch('footer.html')
+                        .then(response => response.text())
+                        .then(data => {
+                            document.body.insertAdjacentHTML('beforeend', data);
+                        });
+            });
+        </script>
+        <script type="text/javascript">
+            //========= Hero Slider 
+            tns({
+                container: '.hero-slider',
+                slideBy: 'page',
+                autoplay: true,
+                autoplayButtonOutput: false,
+                mouseDrag: true,
+                gutter: 0,
+                items: 1,
+                nav: false,
+                controls: true,
+                controlsText: ['<i class="lni lni-chevron-left"></i>', '<i class="lni lni-chevron-right"></i>'],
+            });
+
+            //======== Brand Slider
+            tns({
+                container: '.brands-logo-carousel',
+                autoplay: true,
+                autoplayButtonOutput: false,
+                mouseDrag: true,
+                gutter: 15,
+                nav: false,
+                controls: false,
+                responsive: {
+                    0: {
+                        items: 1,
+                    },
+                    540: {
+                        items: 3,
+                    },
+                    768: {
+                        items: 5,
+                    },
+                    992: {
+                        items: 6,
+                    }
+                }
+            });
+        </script>
+    </body>
+
+</html>

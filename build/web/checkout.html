@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <meta http-equiv="Cache-Control" content="no-store"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <meta http-equiv="Expires" content="0"/>
+        <title>Core Elements | CheckOut</title>
+
+        <link rel="icon" type="image/x-icon" href="assets/images/Core Element11.png" />
+
+        <!-- ========================= CSS here ========================= -->
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+        <link rel="stylesheet" href="assets/css/LineIcons.3.0.css" />
+        <link rel="stylesheet" href="assets/css/tiny-slider.css" />
+        <link rel="stylesheet" href="assets/css/glightbox.min.css" />
+        <link rel="stylesheet" href="assets/css/notification.css" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <link rel="stylesheet" href="assets/css/style.css" />
+
+    </head>
+
+    <body onload="loadCheckoutData();">
+        <!--[if lte IE 9]>
+          <p class="browserupgrade">
+            You are using an <strong>outdated</strong> browser. Please
+            <a href="https://browsehappy.com/">upgrade your browser</a> to improve
+            your experience and security.
+          </p>
+        <![endif]-->
+
+        <!-- Preloader -->
+        <div class="preloader">
+            <div class="preloader-inner">
+                <div class="preloader-icon">
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+        <!-- /End Preloader -->
+
+
+
+        <section class="section py-3 py-md-5 py-xl-8">
+            <div class="container">
+                <div class="row gy-4 align-items-center ">
+                    <div class="row">
+                        <div class="col-xl-8">
+
+                            <div class="card cardcheckout rounded-0">
+                                <div class="card-body">
+                                    <ol class="activity-checkout mb-0 px-4 mt-3">
+
+
+                                        <div class="feed-item-list mb-4">
+                                            <div>
+                                                <h5 class="font-size-16 mb-3">Ship to</h5>
+                                                <div class="mb-3">
+                                                    <div class="row" id="checkout-address-items">
+
+
+
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <hr>
+
+                                            <form>
+                                                <div class="row">
+                                                    <div class="col-lg-6">
+                                                        <div class="mb-3">
+                                                            <label class="form-label" for="firstName">First Name</label>
+                                                            <input type="text" class="form-control" id="firstName" placeholder="First Name">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-6">
+                                                        <div class="mb-3">
+                                                            <label class="form-label" for="lastName">Last Name</label>
+                                                            <input type="email" class="form-control" id="lastName" placeholder="Last Name">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-12">
+                                                        <div class="mb-3">
+                                                            <label class="form-label" for="mobile">Phone</label>
+                                                            <input type="text" class="form-control" id="mobile" placeholder="Enter Phone no.">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-12">
+                                                        <div class="mb-3">
+                                                            <label class="form-label" for="lineOne">Address Line One</label>
+                                                            <input type="text" class="form-control" id="lineOne" placeholder="Line one ">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-12">
+                                                        <div class="mb-3">
+                                                            <label class="form-label" for="lineTwo">Address Line two</label>
+                                                            <input type="text" class="form-control" id="lineTwo" placeholder="Line Two ">
+                                                        </div>
+                                                    </div>
+
+                                                   <div class="col-lg-6">
+                                                        <div class="mb-4 mb-lg-0">
+                                                            <label class="form-label">City</label>
+                                                            <select class="form-control form-select" title="City" id="selectCityCheckout">
+                                                                <option value="0">Select City</option>                                  
+                                                            </select>
+                                                        </div>
+                                                    </div>
+
+
+                                                    <div class="col-lg-6">
+                                                        <div class="mb-0">
+                                                            <label class="form-label" for="zip-code">Zip / Postal code</label>
+                                                            <input type="text" class="form-control" id="zip-code" placeholder="Enter Postal code">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-6 d-none">
+                                                        <div class="mb-0">
+                                                            <label class="form-label" for="Addressid">Addressid/label>
+                                                            <input type="text" class="form-control" id="selectedAddressId" placeholder="Enter Postal code">
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </form>
+                                            <hr>
+                                        </div>
+
+
+                                        <div class="feed-item-list">
+                                            <div class="mb-4">
+                                                <h5 class="font-size-16 mb-4">Shipping method :</h5>
+                                                <div  id="delivery-type">
+                                                    <h6 class="font-size-16 mb-0">Order Summary <span class="float-end ms-2">#MN0124</span></h6>
+                                                </div>
+                                            </div>
+                                            <hr>
+                                            <div>
+                                                <h5 class="font-size-14 mb-3">Payment method :</h5>
+                                                <div class="row">
+
+                                                    <div class="col-lg-3 col-sm-6">
+                                                        <div>
+                                                            <label class="card-radio-label">
+                                                                <input type="radio" name="pay-method" id="pay-methodoption3" class="card-radio-input" checked="">
+
+                                                                <span class="card-radio py-3 text-center text-truncate">
+                                                                    <a style="height: 50px;" ><img
+                                                                            src="assets/images/icons/mastercard-visa-cards-logos-icons-701751695036083sdqsk5ncvn.png" alt="#"></a
+                                                                    <p>Cash on Delivery</p>
+                                                                </span>
+                                                            </label>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </ol>
+                                </div>
+                            </div>
+
+                            <div class="row my-4">
+                                <div class="col-6">
+                                    <div class="d-grid">
+                                        <div class="button">
+                                            <a class="btn col-12" type="submit"  href="index.html#trending-product">Continue Shopping</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="d-grid">
+                                        <div class="button">
+                                            <a class="btn col-12" type="submit" onclick="checkout();">Procced</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div> <!-- end row-->
+                        </div>
+                        <div class="col-xl-4">
+                            <div class="card checkout-order-summary rounded-0">
+                                <div class="card-body">
+                                    <div class="p-3 bg-light mb-3">
+                                        <h5 class="font-size-16 mb-0">Order Summary <span class="float-end ms-2">#MN0124</span></h5>
+                                    </div>
+                                    <div class="table-responsive">
+                                        <table class="table table-centered mb-0 table-nowrap">
+                                            <thead>
+                                                <tr>
+                                                    <th class="border-top-0" style="width: 110px;" scope="col">Product</th>
+                                                    <th class="border-top-0" scope="col">Product Desc</th>
+                                                    <th class="border-top-0" scope="col">Price</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody id="checkout-cart-items">
+
+                                            </tbody>
+                                            <tbody>
+                                                <tr>
+                                                    <td colspan="2">
+                                                        <strong class="font-size-14 m-0">Sub Total :</strong>
+                                                    </td>
+                                                    <td>
+                                                        <strong class="font-size-14 m-0" id="checkout-cart-subtotal"></strong>
+                                                    </td>
+                                                </tr>
+
+
+                                                <tr>
+                                                    <td colspan="2">
+                                                        <strong class="font-size-14 m-0">Shipping Charge :</strong>
+                                                    </td>
+
+                                                    <td>
+                                                        <strong class="font-size-14 m-0" id="shipping-price"></strong>
+                                                    </td>
+                                                </tr>                     
+
+                                                <tr class="bg-light">
+                                                    <td colspan="2">
+                                                        <strong class="font-size-14 m-0">Total:</strong>
+                                                    </td>
+                                                    <td>
+                                                        <strong class="font-size-14 m-0"  id="checkout-cart-total"></strong>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ========================= scroll-top ========================= -->
+        <a href="#" class="scroll-top">
+            <i class="lni lni-chevron-up"></i>
+        </a>
+
+        <!-- ========================= JS here ========================= -->
+        <script type="text/javascript" src="https://www.payhere.lk/lib/payhere.js"></script>
+        <script src="assets/js/bootstrap.min.js"></script>
+        <script src="assets/js/tiny-slider.js"></script>
+        <script src="assets/js/glightbox.min.js"></script>
+        <script src="assets/js/notification.js"></script>
+        <script src="assets/js/main.js"></script>
+        <script src="assets/js/sign-in.js"></script>
+
+        <script src="assets/js/verify-account.js"></script>
+        <script src="assets/js/wishlist.js"></script>
+        <script src="assets/js/single-product.js"></script>
+
+        <script src="assets/js/my-account.js"></script>
+        <script src="assets/js/index.js"></script>
+        <script src="assets/js/checkout.js"></script>
+        <!-- Header/Footer Include Script -->
+        <script>
+
+                                                // Load header and footer
+                                                document.addEventListener('DOMContentLoaded', function () {
+                                                    fetch('header.html')
+                                                            .then(response => response.text())
+                                                            .then(data => {
+                                                                document.body.insertAdjacentHTML('afterbegin', data);
+                                                                loadDataHome();
+                                                                indexOnloadFunctions();
+                                                                loadProductDataHome();
+                                                                loadCheckoutData();
+                                                            });
+
+                                                    fetch('footer.html')
+                                                            .then(response => response.text())
+                                                            .then(data => {
+                                                                document.body.insertAdjacentHTML('beforeend', data);
+                                                            });
+                                                });
+        </script>
+        <script>
+
+        </script>
+        <script type="text/javascript">
+            //========= Hero Slider 
+            tns({
+                container: '.hero-slider',
+                slideBy: 'page',
+                autoplay: true,
+                autoplayButtonOutput: false,
+                mouseDrag: true,
+                gutter: 0,
+                items: 1,
+                nav: false,
+                controls: true,
+                controlsText: ['<i class="lni lni-chevron-left"></i>', '<i class="lni lni-chevron-right"></i>'],
+            });
+
+            //======== Brand Slider
+            tns({
+                container: '.brands-logo-carousel',
+                autoplay: true,
+                autoplayButtonOutput: false,
+                mouseDrag: true,
+                gutter: 15,
+                nav: false,
+                controls: false,
+                responsive: {
+                    0: {
+                        items: 1,
+                    },
+                    540: {
+                        items: 3,
+                    },
+                    768: {
+                        items: 5,
+                    },
+                    992: {
+                        items: 6,
+                    }
+                }
+            });
+        </script>
+    </body>
+
+</html>

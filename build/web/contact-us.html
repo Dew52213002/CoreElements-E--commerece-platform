@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Core Elements | Contact Us</title>
+
+        <link rel="icon" type="image/x-icon" href="assets/images/Core Element11.png" />
+
+        <!-- ========================= CSS here ========================= -->
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+        <link rel="stylesheet" href="assets/css/LineIcons.3.0.css" />
+        <link rel="stylesheet" href="assets/css/tiny-slider.css" />
+        <link rel="stylesheet" href="assets/css/glightbox.min.css" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+
+
+    </head>
+
+    <body>
+        <!--[if lte IE 9]>
+          <p class="browserupgrade">
+            You are using an <strong>outdated</strong> browser. Please
+            <a href="https://browsehappy.com/">upgrade your browser</a> to improve
+            your experience and security.
+          </p>
+        <![endif]-->
+
+        <!-- Preloader -->
+        <div class="preloader">
+            <div class="preloader-inner">
+                <div class="preloader-icon">
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+        <!-- /End Preloader -->
+
+
+
+        <section class="section py-3 py-md-5 py-xl-8">
+            <div class="container">
+                <div class="row gy-4 align-items-center">
+
+                    <div class="col-lg-6 contact_col">
+                        <div class="contact_contents">
+                            <h3 style="font-weight: bold;" class="mb-3">Contact Us</h3>
+                            <p class="mb-3">There are many ways to contact us. You may drop us a line, give us a call or
+                                send an email,
+                                choose what suits you the most.</p>
+                            <div>
+                                <p>General Hotline - (011) 234 1233</p>
+                                <p>Order Updates - 076 5431212</p>
+                                <p>General Email - info@coreelements.lk</p>
+                                <p>Order Email - online@coreelement.lk</p>
+                            </div>
+                            <div>
+                                <p>--------------------------------------------------------------</p>
+                            </div>
+                            <div>
+                                <p>Monday-Friday:9.00 am - 8.00 pm</p>
+                                <p>Saturday:10.00 am - 6.00 pm</p>
+                                <p>Sunday:Closed</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 get_in_touch_col">
+                        <div class="get_in_touch_contents text-center">
+                            <h3 style="font-weight: bold;" class="mb-3">Get In Touch With Us!</h3>
+                            <p class="mb-3">Fill out the form below to recieve a free and confidential.</p>
+                            <form action="post">
+                                <div class="col-12">
+                                    <div class="form-floating mb-1">
+                                        <input type="name" class="form-control rounded-1 border-secondary " name="name"
+                                               id="name" placeholder="name" required />
+                                        <label for="name" class="form-label">Name</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating mb-1">
+                                        <input type="email" class="form-control rounded-1 border-secondary " name="email"
+                                               id="email" placeholder="name@example.com" required />
+                                        <label for="email" class="form-label">Email</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating mb-1">
+                                        <textarea class="form-control h-100 rounded-1 border-secondary " id="message" rows="5" required></textarea>
+                                        <label for="message" class="form-label">Message</label>
+                                    </div>
+                                </div>
+                                <div class="button">
+                                    <a class="btn col-12" type="submit">Send Message</a>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- ========================= scroll-top ========================= -->
+        <a href="#" class="scroll-top">
+            <i class="lni lni-chevron-up"></i>
+        </a>
+
+        <!-- ========================= JS here ========================= -->
+        <script src="assets/js/bootstrap.min.js"></script>
+        <script src="assets/js/tiny-slider.js"></script>
+        <script src="assets/js/glightbox.min.js"></script>
+        <script src="assets/js/main.js"></script>
+        <script src="assets/js/my-account.js"></script>
+        <!-- Header/Footer Include Script -->
+        <script>
+            // Load header and footer
+            document.addEventListener('DOMContentLoaded', function () {
+                fetch('header.html')
+                        .then(response => response.text())
+                        .then(data => {
+                            document.body.insertAdjacentHTML('afterbegin', data);
+                            loadDataHome();
+                        });
+
+                fetch('footer.html')
+                        .then(response => response.text())
+                        .then(data => {
+                            document.body.insertAdjacentHTML('beforeend', data);
+                        });
+            });
+            // Function to show alert
+            function showAlert(message) {
+                const alertElement = document.getElementById('alert');
+                alertElement.innerHTML = `<strong>Success!</strong> ${message}`;
+                alertElement.classList.remove('fade');
+                alertElement.classList.add('show');
+            }
+            // Remove this timeout if you want manual control of alerts
+        </script>
+        <script type="text/javascript">
+            //========= Hero Slider 
+            tns({
+                container: '.hero-slider',
+                slideBy: 'page',
+                autoplay: true,
+                autoplayButtonOutput: false,
+                mouseDrag: true,
+                gutter: 0,
+                items: 1,
+                nav: false,
+                controls: true,
+                controlsText: ['<i class="lni lni-chevron-left"></i>', '<i class="lni lni-chevron-right"></i>'],
+            });
+
+            //======== Brand Slider
+            tns({
+                container: '.brands-logo-carousel',
+                autoplay: true,
+                autoplayButtonOutput: false,
+                mouseDrag: true,
+                gutter: 15,
+                nav: false,
+                controls: false,
+                responsive: {
+                    0: {
+                        items: 1,
+                    },
+                    540: {
+                        items: 3,
+                    },
+                    768: {
+                        items: 5,
+                    },
+                    992: {
+                        items: 6,
+                    }
+                }
+            });
+        </script>
+    </body>
+
+</html>
